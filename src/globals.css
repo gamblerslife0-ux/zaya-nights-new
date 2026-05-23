@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 255 22% 6%;
+    --foreground: 270 20% 96%;
+
+    --card: 258 28% 10%;
+    --card-foreground: 270 20% 96%;
+
+    --popover: 258 28% 10%;
+    --popover-foreground: 270 20% 96%;
+
+    --primary: 322 72% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 255 18% 16%;
+    --secondary-foreground: 270 20% 96%;
+
+    --muted: 255 16% 15%;
+    --muted-foreground: 270 10% 70%;
+
+    --accent: 206 82% 60%;
+    --accent-foreground: 255 22% 10%;
+
+    --destructive: 350 74% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 255 13% 21%;
+    --input: 255 13% 21%;
+    --ring: 322 72% 60%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 258 28% 10%;
+    --sidebar-foreground: 270 20% 96%;
+    --sidebar-primary: 322 72% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 255 18% 16%;
+    --sidebar-accent-foreground: 270 20% 96%;
+    --sidebar-border: 255 13% 21%;
+    --sidebar-ring: 322 72% 60%;
+  }
+
+  .dark {
+    --background: 255 22% 6%;
+    --foreground: 270 20% 96%;
+    --card: 258 28% 10%;
+    --card-foreground: 270 20% 96%;
+    --popover: 258 28% 10%;
+    --popover-foreground: 270 20% 96%;
+    --primary: 322 72% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 255 18% 16%;
+    --secondary-foreground: 270 20% 96%;
+    --muted: 255 16% 15%;
+    --muted-foreground: 270 10% 70%;
+    --accent: 206 82% 60%;
+    --accent-foreground: 255 22% 10%;
+    --destructive: 350 74% 58%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 255 13% 21%;
+    --input: 255 13% 21%;
+    --ring: 322 72% 60%;
+    --sidebar-background: 258 28% 10%;
+    --sidebar-foreground: 270 20% 96%;
+    --sidebar-primary: 322 72% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 255 18% 16%;
+    --sidebar-accent-foreground: 270 20% 96%;
+    --sidebar-border: 255 13% 21%;
+    --sidebar-ring: 322 72% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
