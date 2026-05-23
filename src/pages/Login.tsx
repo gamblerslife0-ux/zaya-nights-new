@@ -45,7 +45,7 @@ function Login() {
                   Κρατήσεις van για premium άφιξη στο club.
                 </h1>
                 <p className="max-w-xl text-base leading-8 text-zinc-200/90 sm:text-lg">
-                  Οι πελάτες κλείνουν online παραλαβή, ενώ οι admins βλέπουν σε πραγματικό χρόνο όλα τα αιτήματα και οργανώνουν τις διαδρομές.
+                  Οι πελάτες κλείνουν online παραλαβή, ενώ οι διαχειριστές βλέπουν σε πραγματικό χρόνο όλα τα αιτήματα και οργανώνουν τις διαδρομές.
                 </p>
               </div>
             </div>
@@ -88,7 +88,7 @@ function Login() {
               <div className="inline-flex rounded-full border border-fuchsia-400/20 bg-fuchsia-500/10 px-4 py-2 text-xs uppercase tracking-[0.35em] text-fuchsia-100">
                 Login / Sign Up
               </div>
-              <h2 className="text-3xl font-semibold text-white">Σύνδεση στο Zaya Nights Access</h2>
+              <h2 className="text-3xl font-semibold text-white">Σύνδεση στο Zaya Nights Service</h2>
               <p className="text-sm leading-7 text-muted-foreground">
                 Δημιούργησε λογαριασμό ή συνδέσου για να κάνεις κράτηση παραλαβής με van.
               </p>
